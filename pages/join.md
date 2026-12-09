@@ -41,7 +41,7 @@ Located at 185 Warbonnet Drive about 1 mile from campus and a two minute drive f
 
 Phone: 208-885-5365
 
-Website: [La Quinta Inn](https://www.wyndhamhotels.com/laquinta/moscow-idaho/la-quinta-moscow-pullman/rooms-rates?brand_id=LQ&checkInDate=4/3/2026&checkOutDate=4/4/2026&useWRPoints=false&children=0&adults=1&rooms=1&loc=ChIJ0WHAIi0hoFQRbK3q5g0V_T4&sessionId=1767037315&corpCode=9989293110)
+Website: [La Quinta Inn](https://www.wyndhamhotels.com/laquinta/moscow-idaho/la-quinta-moscow-pullman/rooms-rates?location=Moscow%2C+ID%2C+USA&normalizedLocation=Moscow%2C+ID%2C+US&lat=46.73238749999999&lng=-117.0001651&checkInDate=3%2F19%2F2027&checkOutDate=3%2F21%2F2027&rooms=1&adults=1&children=0&useWRPoints=false&pets=false&rateType=corporate-code&corpCode=9989293110)
 
 ### Moscow Best Western Inn
 
