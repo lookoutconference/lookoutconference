@@ -10,6 +10,8 @@ main:
     url: /join/
   - title: "Proceedings" 
     url: /proceedings/
+  - title: "Postcards" 
+    url: /postcard/
   - title: "Archives"
     url: /archives/
 
